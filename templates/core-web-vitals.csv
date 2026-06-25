@@ -1,0 +1,10 @@
+Domain,URL,LCP (mobile),INP (mobile),CLS (mobile),Performance Score (mobile),Performance Score (desktop)
+example.com,https://example.com/,,,,,,
+example.com,https://example.com/top-page-1,,,,,,
+example.com,https://example.com/top-page-2,,,,,,
+competitor1.com,https://competitor1.com/,,,,,,
+competitor1.com,https://competitor1.com/top-page-1,,,,,,
+competitor2.com,https://competitor2.com/,,,,,,
+competitor2.com,https://competitor2.com/top-page-1,,,,,,
+competitor3.com,https://competitor3.com/,,,,,,
+competitor3.com,https://competitor3.com/top-page-1,,,,,,
